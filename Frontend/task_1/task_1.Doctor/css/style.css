@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: white;
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+}
+
+.doctor-img {
+    width: 50%;
+}
+
+.doctor-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.form-section {
+    width: 50%;
+    padding: 40px;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+hr {
+    border: 2px solid darkred;
+    margin-bottom: 30px;
+}
+
+.form-elemint {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.form-elemint label {
+    width: 130px;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.form-elemint input[type="date"],
+.form-elemint input[type="time"],
+.form-elemint input[type="text"],
+.form-elemint input[type="tel"] {
+    padding: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.form-elemint input[type="text"],
+.form-elemint input[type="tel"] {
+    flex: 1;
+    min-width: 0;
+}
+
+textarea {
+    flex: 1;
+    padding: 6px;
+    border: 1px solid #ccc;
+    height: 80px;
+    resize: none;
+    font-size: 14px;
+    min-width: 0;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.checkbox-group p {
+    margin-bottom: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 6px 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
