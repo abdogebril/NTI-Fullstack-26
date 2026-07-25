@@ -1,0 +1,16 @@
+{
+    "name": "abdullah/mvc",
+    "description": "Simple PHP MVC Project",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Abdullah\\Mvc\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Abdullah Gebril"
+        }
+    ],
+    "require": {}
+}
